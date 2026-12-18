@@ -1,9 +1,10 @@
-#!name = 💯DNS映射
-#!desc = 1.特定域名使用指定DNS进行解析 2.特殊地址使用规范DNS进行解析
+#!name = 💯 DNS映射
+#!desc = 1.特定域名使用指定DNS进行解析\n2.特殊地址使用规范DNS进行解析
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
 #!author = B3TT3R
+#!category =  Self
 #!homepage = https://github.com/VirgilClyne/GetSomeFries/wiki/🌐-DNS
-#!update = 2025-03-20
+#!date = 2025-03-20
 
 [Host]
 # --- CUSTOM DNS ---
