@@ -1,5 +1,6 @@
-#!name=Netflix Unlock Check
-#!desc=Netflix Unlock Check
+#!name = Netflix Unlock Check
+#!desc = Netflix Unlock Check
+#!category =  Panel
 
 [Panel]
 netflix_check = script-name=nf_check, title="Netflix", update-interval=1
