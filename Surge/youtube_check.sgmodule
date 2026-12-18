@@ -1,5 +1,6 @@
-#!name=YouTube Premium Unlock Check
-#!desc=YouTube Premium Unlock Check
+#!name = YouTube Premium Unlock Check
+#!desc = YouTube Premium Unlock Check
+#!category =  Panel
 
 [Panel]
 youtube_check = script-name=youtube_check, title="YouTube Premium", update-interval=1
