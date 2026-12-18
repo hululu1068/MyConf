@@ -1,5 +1,6 @@
-#!name=Disney Unlock Check
-#!desc=Disney Unlock Check
+#!name = Disney Unlock Check
+#!desc = Disney Unlock Check
+#!category =  Panel
 
 [Panel]
 disney_check = script-name=disney_check,title=Disney+,style=alert,update-interval=1800
